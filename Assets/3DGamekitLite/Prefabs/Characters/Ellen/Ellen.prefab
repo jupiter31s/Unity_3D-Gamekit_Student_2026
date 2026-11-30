@@ -15411,6 +15411,7 @@ GameObject:
   - component: {fileID: 114166992771378430}
   - component: {fileID: 5510395900186259754}
   - component: {fileID: 3123433123474666989}
+  - component: {fileID: 4003026353087639881}
   m_Layer: 9
   m_Name: Ellen
   m_TagString: Player
@@ -15693,6 +15694,19 @@ MonoBehaviour:
   dataSettings:
     dataTag: PlayerHealth
     persistenceType: 3
+--- !u!114 &4003026353087639881
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1991219941496362}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a75132982eb75564c9dd65f932e25b6a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EllenAudio
+  ellenAudioData: {fileID: 11400000, guid: 1987e4f73640ddd4ab9facc3db58f879, type: 2}
 --- !u!1 &1991646998098166
 GameObject:
   m_ObjectHideFlags: 0
