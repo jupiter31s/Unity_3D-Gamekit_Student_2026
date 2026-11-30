@@ -1,6 +1,7 @@
 using UnityEngine;
 using Gamekit3D.Message;
 using System.Collections;
+using System.Runtime.CompilerServices;
 using UnityEngine.XR.WSA;
 
 namespace Gamekit3D
@@ -415,12 +416,14 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
-
+                //Player land sound
+                Debug.Log("play land sound");
+                
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
             {
-
+                // Player 
             }
 
             if (m_CurrentStateInfo.shortNameHash == m_HashHurt && m_PreviousCurrentStateInfo.shortNameHash != m_HashHurt)
@@ -525,6 +528,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
+            Debug.Log("Combo is: " + throwing);
         }
 
         // This is called by an animation event when Ellen finishes swinging her staff.
