@@ -542,6 +542,31 @@ namespace Gamekit3D
             meleeWeapon.EndAttack();
             m_InAttack = false;
         }
+        
+        // c
+        public void FootstepAudioPlay()
+        {
+            RaycastHit hit;
+            if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, maxDistance: 1f))
+            {
+                Debug.Log("Footstep playing on: " + hit.collider.tag);
+            }
+            else
+            {
+                Debug.Log("Nothing");
+            }
+            
+            
+            
+            
+            
+            
+            
+        }
+        
+        
+        
+        
 
         // This is called by Checkpoints to make sure Ellen respawns correctly.
         public void SetCheckpoint(Checkpoint checkpoint)

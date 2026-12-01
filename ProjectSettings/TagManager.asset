@@ -6,6 +6,10 @@ TagManager:
   tags:
   - FlythroughCam
   - Box
+  - Grass
+  - Dirt
+  - Metal
+  - Water
   layers:
   - Default
   - TransparentFX

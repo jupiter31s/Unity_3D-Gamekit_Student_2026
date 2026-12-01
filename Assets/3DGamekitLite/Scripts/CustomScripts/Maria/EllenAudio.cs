@@ -24,7 +24,7 @@ public class EllenAudio : MonoBehaviour
     public void MeleeAudioPlay(int comboValue, GameObject meleeObj)
     {
         // Initializes the meleeInstance wih reference to the MeleeAttack EventReference that is held by ellenAudioData
-        meleeInstance = RuntimeManager.CreateInstance(ellenAudioData.meleeAttack);
+        meleeInstance = RuntimeManager.CreateInstance(ellenAudioData.meleeAttackEvent);
         
         // Attaches the newly created EventInstance to a unique GameObject that is received to the Method
         RuntimeManager.AttachInstanceToGameObject(meleeInstance, meleeObj);
@@ -44,7 +44,7 @@ public class EllenAudio : MonoBehaviour
         //Debug.Log("Combo is: " + comboValue);
     }
     
-    public void FootstepAudioPlay 
+    
     
     
     

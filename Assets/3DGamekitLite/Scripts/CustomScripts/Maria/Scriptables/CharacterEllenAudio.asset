@@ -33,7 +33,7 @@ MonoBehaviour:
       Data3: -1371105863
       Data4: 1934025297
     Path: event:/Sound/SFX/Avatar/Land
-  meleeAttack:
+  meleeAttackEvent:
     Guid:
       Data1: 2066058892
       Data2: 1243587782
