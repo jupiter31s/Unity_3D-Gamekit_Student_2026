@@ -6,8 +6,10 @@ using FMODUnity;
 public class EllenAudio : MonoBehaviour
 {
     
-    [SerializeField] private CharacterAudio ellenAudioData;
+    public CharacterAudio ellenAudioData;
     private EventInstance meleeInstance;
+    
+    
     
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
@@ -43,7 +45,19 @@ public class EllenAudio : MonoBehaviour
         
         //Debug.Log("Combo is: " + comboValue);
     }
-    
+
+
+    public void FootstepAudioPlay(string tag, GameObject footObj)
+    {
+        EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.footstepEvent);
+        RuntimeManager.AttachInstanceToGameObject(eventInstance, footObj);
+        eventInstance.setParameterByNameWithLabel("SurfaceType", tag);
+        eventInstance.start();
+        eventInstance.release();
+        eventInstance.clearHandle();
+
+
+    }
     
     
     
