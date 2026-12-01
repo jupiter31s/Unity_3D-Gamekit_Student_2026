@@ -14,25 +14,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CharacterAudio
   footstepEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -627657054
+      Data2: 1103916906
+      Data3: 105943207
+      Data4: 755360572
+    Path: event:/Sound/SFX/Avatar/Run
   jumpEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: -119282420
+      Data2: 1188517970
+      Data3: 159987092
+      Data4: 832656432
+    Path: event:/Sound/SFX/Avatar/Jump
   landEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1914712951
+      Data2: 1221365214
+      Data3: -1371105863
+      Data4: 1934025297
+    Path: event:/Sound/SFX/Avatar/Land
   meleeAttack:
     Guid:
       Data1: 2066058892

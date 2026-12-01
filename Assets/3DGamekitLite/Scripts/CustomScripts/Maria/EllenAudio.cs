@@ -44,5 +44,8 @@ public class EllenAudio : MonoBehaviour
         //Debug.Log("Combo is: " + comboValue);
     }
     
+    public void FootstepAudioPlay 
+    
+    
     
 }
