@@ -549,7 +549,7 @@ namespace Gamekit3D
             RaycastHit hit;
             if (Physics.Raycast(footstepSource.transform.position, Vector3.down, out hit, maxDistance: 1f))
             {
-                ellenAudio.FootstepAudioPlay(hit.collider.tag, footstepSource);
+                ellenAudio.FootstepPlay(hit.collider.tag, footstepSource);
                 //Debug.Log("Footstep playing on: " + hit.collider.tag);
             }
             else

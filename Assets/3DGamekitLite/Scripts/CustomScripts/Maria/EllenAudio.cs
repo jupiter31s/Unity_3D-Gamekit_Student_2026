@@ -47,7 +47,7 @@ public class EllenAudio : MonoBehaviour
     }
 
 
-    public void FootstepAudioPlay(string tag, GameObject footObj)
+    public void FootstepPlay(string tag, GameObject footObj)
     
     {
         EventInstance eventInstance = RuntimeManager.CreateInstance(ellenAudioData.footstepEvent);
